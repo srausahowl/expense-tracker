@@ -1,0 +1,32 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0a0a1a;color:#e0e0e0;display:flex;justify-content:center;padding:20px}
+.container{max-width:500px;width:100%}
+h1{text-align:center;margin-bottom:20px;font-size:24px}
+.balance-card{background:linear-gradient(135deg,#667eea,#764ba2);border-radius:16px;padding:24px;margin-bottom:20px}
+.balance-label{font-size:13px;opacity:.8;display:block}
+.balance-amount{font-size:36px;font-weight:700;display:block;margin:8px 0 16px}
+.balance-row{display:flex;justify-content:space-between}
+.balance-row div{display:flex;flex-direction:column;gap:2px}
+.balance-row span:first-child{font-size:12px;opacity:.7}
+.income span:last-child{color:#6ee7b7}
+.expense span:last-child{color:#fca5a5}
+form{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+form input,form select{padding:12px;background:#1a1a2e;border:1px solid #2a2a4a;border-radius:8px;color:#e0e0e0;font-size:14px}
+form input[type=text]{flex:2;min-width:120px}
+form input[type=number]{flex:1;min-width:80px}
+form select{flex:1;min-width:80px}
+form button{padding:12px 20px;background:#667eea;border:none;border-radius:8px;color:#fff;font-weight:600;cursor:pointer;transition:.2s}
+form button:hover{background:#5a6fd6}
+.chart-section{background:#1a1a2e;border-radius:12px;padding:16px;margin-bottom:20px}
+.chart-section h3{margin-bottom:12px;font-size:16px}
+canvas{width:100%}
+.history h3{margin-bottom:12px;font-size:16px}
+.transaction{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:#1a1a2e;border-radius:8px;margin-bottom:6px;border-left:3px solid transparent}
+.transaction.income{border-left-color:#6ee7b7}
+.transaction.expense{border-left-color:#fca5a5}
+.transaction .info{display:flex;align-items:center;gap:10px}
+.transaction .amount{font-weight:600;font-variant-numeric:tabular-nums}
+.transaction .amount.income{color:#6ee7b7}
+.transaction .amount.expense{color:#fca5a5}
+.transaction .delete{background:none;border:none;color:#666;cursor:pointer;font-size:16px;padding:4px 8px}
+.transaction .delete:hover{color:#ef4444}

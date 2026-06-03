@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💰 Expense Tracker</h1>
+        <div class="balance-card">
+            <span class="balance-label">Balance</span>
+            <span class="balance-amount" id="balance">$0.00</span>
+            <div class="balance-row">
+                <div class="income"><span>Income</span><span id="incomeTotal">$0.00</span></div>
+                <div class="expense"><span>Expense</span><span id="expenseTotal">$0.00</span></div>
+            </div>
+        </div>
+        <form id="addForm">
+            <input type="text" id="descInput" placeholder="Description" required>
+            <input type="number" id="amountInput" placeholder="Amount" step="0.01" required>
+            <select id="typeInput"><option value="income">+ Income</option><option value="expense">- Expense</option></select>
+            <select id="catInput"><option value="💼">💼 Work</option><option value="🍔">🍔 Food</option><option value="🏠">🏠 Home</option><option value="🎮">🎮 Fun</option><option value="🚗">🚗 Transport</option><option value="💊">💊 Health</option><option value="📦">📦 Other</option></select>
+            <button type="submit">Add</button>
+        </form>
+        <div class="chart-section">
+            <h3>This Month</h3>
+            <canvas id="chart" width="300" height="150"></canvas>
+        </div>
+        <div class="history"><h3>Transactions</h3><div id="transactionList"></div></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
